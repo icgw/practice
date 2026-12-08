@@ -1,0 +1,19 @@
+seed: 42
+
+data:
+  root: "../data"
+  batch_size: 64
+  num_workers: 2
+  pin_memory: true
+
+model:
+  num_classes: 10
+  dropout: 0.5
+
+train:
+  epochs: 5
+  lr: 0.001
+  weight_decay: 0.0
+  device: "auto"        # auto | cpu | cuda
+  output_dir: "./outputs"
+  checkpoint_name: "mnist_cnn.pth"
